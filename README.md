@@ -1,0 +1,1 @@
+# qa-lab5-sych
